@@ -1,0 +1,28 @@
+{
+  "name": "SaveImpact",
+  "version": "0.1.0",
+  "description": "SaveImpact is a decentralized microsavings and investment platform on Celo that enables users to save small amounts of cUSD, automatically invest in low-risk DeFi pools, and optionally donate part of their returns to verified community projects, ensuring both financial growth and social impact.",
+  "private": true,
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "clean": "turbo clean",
+    "type-check": "turbo type-check",
+    "contracts:compile": "turbo run compile --filter=hardhat",
+    "contracts:test": "turbo run test --filter=hardhat",
+    "contracts:deploy": "turbo run deploy --filter=hardhat",
+    "contracts:deploy:alfajores": "turbo run deploy:alfajores --filter=hardhat",
+    "contracts:deploy:celo": "turbo run deploy:celo --filter=hardhat"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "turbo": "^1.10.16",
+    "typescript": "^5.2.2"
+  },
+  "packageManager": "pnpm@8.10.0",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}

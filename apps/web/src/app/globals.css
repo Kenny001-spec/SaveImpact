@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------------------------
+   SaveImpact theme variables
+   --------------------------- */
+:root {
+  --background: 0 0% 99%;
+  --foreground: 258 20% 15%;
+
+  --card: 0 0% 100%;
+  --card-foreground: 258 20% 15%;
+
+  --primary: 142 50% 47%;
+  --primary-foreground: 106 5% 99%;
+
+  --secondary: 106 2% 96%;
+  --secondary-foreground: 258 20% 15%;
+
+  --muted: 106 2% 96%;
+  --muted-foreground: 258 20% 45%;
+
+  --accent: 142 50% 47%;
+  --accent-foreground: 106 5% 99%;
+
+  --destructive: 27 70% 57%;
+  --destructive-foreground: 106 5% 99%;
+
+  --border: 106 2% 92%;
+  --input: 106 2% 92%;
+  --ring: 142 50% 47%;
+
+  --radius: 0.75rem;
+}
+
+/* dark theme overrides */
+.dark {
+  --background: 258 2% 8%;
+  --foreground: 106 1% 95%;
+
+  --card: 258 2% 12%;
+  --card-foreground: 106 1% 95%;
+
+  --primary: 142 60% 55%;
+  --primary-foreground: 258 2% 8%;
+
+  --secondary: 258 2% 18%;
+  --secondary-foreground: 106 1% 95%;
+
+  --muted: 258 2% 18%;
+  --muted-foreground: 258 2% 65%;
+
+  --accent: 142 60% 55%;
+  --accent-foreground: 258 2% 8%;
+
+  --destructive: 27 70% 57%;
+  --destructive-foreground: 106 1% 95%;
+
+  --border: 258 2% 18%;
+  --input: 258 2% 18%;
+  --ring: 142 60% 55%;
+}
+
+/* ---------------------------
+   Base layer (Tailwind)
+   --------------------------- */
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: theme("fontFamily.sans");
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-semibold;
+  }
+
+  input, textarea, select, button {
+    @apply rounded-md;
+  }
+}
